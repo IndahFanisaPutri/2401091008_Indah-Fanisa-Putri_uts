@@ -1,0 +1,80 @@
+{
+  "categories": [
+    {
+      "idCategory": "1",
+      "strCategory": "Beef",
+      "strCategoryThumb": "https://www.themealdb.com/images/category/beef.png",
+      "strCategoryDescription": "Beef is the culinary name for meat from cattle."
+    },
+    {
+      "idCategory": "2",
+      "strCategory": "Chicken",
+      "strCategoryThumb": "https://www.themealdb.com/images/category/chicken.png",
+      "strCategoryDescription": "Chicken is the most common type of poultry."
+    },
+    {
+      "idCategory": "3",
+      "strCategory": "Seafood",
+      "strCategoryThumb": "https://www.themealdb.com/images/category/seafood.png",
+      "strCategoryDescription": "Seafood includes fish and shellfish."
+    }
+  ],
+
+  "meals": [
+    {
+      "idMeal": "52772",
+      "strMeal": "Grilled Chicken",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/abc123.jpg",
+      "strCategory": "Chicken"
+    },
+    {
+      "idMeal": "52773",
+      "strMeal": "Beef Rendang",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/def456.jpg",
+      "strCategory": "Beef"
+    },
+    {
+      "idMeal": "52774",
+      "strMeal": "Fried Shrimp",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ghi789.jpg",
+      "strCategory": "Seafood"
+    }
+  ],
+
+  "mealDetail": {
+    "idMeal": "52772",
+    "strMeal": "Grilled Chicken",
+    "strCategory": "Chicken",
+    "strArea": "American",
+    "strInstructions": "Season the chicken and grill for 30 minutes.",
+    "strMealThumb": "https://www.themealdb.com/images/media/meals/abc123.jpg",
+
+    "ingredients": [
+      {
+        "name": "Chicken",
+        "measure": "1 Kg"
+      },
+      {
+        "name": "Salt",
+        "measure": "1 tsp"
+      },
+      {
+        "name": "Pepper",
+        "measure": "1 tsp"
+      }
+    ]
+  },
+
+  "searchResult": [
+    {
+      "idMeal": "52772",
+      "strMeal": "Chicken Curry",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xyz111.jpg"
+    },
+    {
+      "idMeal": "52773",
+      "strMeal": "Chicken Soup",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xyz222.jpg"
+    }
+  ]
+}
